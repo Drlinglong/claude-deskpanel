@@ -1,0 +1,2 @@
+Image 1 — A teal nebula lights her profile beside a blue ringed planet. The 4:1 crop cuts off most of her face and her lowered hand.  
+Image 2 — Warm gold reflections frame her over-the-shoulder view of a violet ringed planet. The 4:1 crop cuts through her face and excludes her lowered hand.

@@ -1,0 +1,70 @@
+# Edit and save to switch scenes; paneld reloads this file about once a second.
+scene = "corp"
+brightness = 60
+state_path = "../run/state.json"
+
+[scenes.dusk]
+video = "../claude-dusk.mp4"
+panel_file = "claude-dusk.mp4"
+module = "scenes.dusk"
+
+[scenes.corp]
+video = "../claude-corp.mp4"
+panel_file = "claude-corp.mp4"
+module = "scenes.corp"
+actor_fps = 24  # PC actor at 24/12 fps. Use 0 for device-side action clips.
+tape_fps = 60   # Independent ticker with a 24 fps actor. Set 0 to follow the actor.
+
+# key frames of the idle file (make_panel_video --even prints them): first, then every N frames, file length
+[scenes.corp.key]
+first = 1
+every = 189
+length = 945
+
+# she waves when Claude or Codex finishes a stretch of work (touch run/trigger-done to test)
+[scenes.corp.actions.wave]
+video = "../claude-corp-wave.mp4"
+panel_file = "claude-corp-wave.mp4"
+frames = 123
+trigger = "done"
+
+# she points at the big screen when an agent needs approval, and thinks now and then when idle
+[scenes.corp.actions.point]
+video = "../claude-corp-point.mp4"
+panel_file = "claude-corp-point.mp4"
+frames = 123
+trigger = "approval"
+
+[scenes.corp.actions.think]
+video = "../claude-corp-think.mp4"
+panel_file = "claude-corp-think.mp4"
+frames = 123
+trigger = "idle"
+
+[scenes.corp.actions.hair]
+video = "../claude-corp-hair.mp4"
+panel_file = "claude-corp-hair.mp4"
+frames = 123
+trigger = "idle"
+
+[scenes.corp.actions.yawn]
+video = "../claude-corp-yawn.mp4"
+panel_file = "claude-corp-yawn.mp4"
+frames = 123
+trigger = "idle"
+
+[scenes.space]
+video = "../claude-space.mp4"
+panel_file = "claude-space.mp4"
+module = "scenes.space"
+
+# GPT-chan scenes (Codex designs, approved 2026-12-11)
+[scenes.frontier]
+video = "../claude-frontier.mp4"
+panel_file = "claude-frontier.mp4"
+module = "scenes.frontier"
+
+[scenes.nightdesk]
+video = "../claude-nightdesk.mp4"
+panel_file = "claude-nightdesk.mp4"
+module = "scenes.nightdesk"

@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: [Shot 1] Polished 2D anime key-visual illustration animated like a high-quality Live2D scene, preserving the exact girl, her long wavy lavender-silver hair, violet eyes, curved ridged pale horns, pointed elf ears, the white endless-knot hair ornament with its tassel earring, her lavender dragon wings, the grey-white engineering jacket with black panels and the knot clasp, the orbital shipyard behind the big window with the planet and the docked ship, the line art, colours and proportions of <Picture 1>. The camera is perfectly static and locked off for the whole shot. She looks at the viewer with a calm, confident little smile, breathes softly so her shoulders rise and fall, blinks naturally once or twice and tilts her head very slightly. Strands of her hair drift gently as if in a faint air current from the station vents, the tassel earring sways, the tips of her wings shift a little. Behind her, the sunlight glints and flares softly on the window frame, tiny lights blink along the docked ship, the yellow gantry crane slides a little, and the robot arm in the hangar on the left moves slowly. The whole motion is calm, continuous and loop-like. Keep a normal neck, the same face, no new objects, no extra characters, no text, no logo, no camera movement, no body warping and no background change.
+
+overall_soundscape: Low hum of a space station, soft vents, distant machinery. No speech.
+
+non_diegetic_music: N/A

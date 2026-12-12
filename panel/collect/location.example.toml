@@ -1,0 +1,7 @@
+# Weather and sky location for the collector. Copy this file to location.toml (git ignores it)
+# and put in your own place. The name is what the scenes print; the coordinates feed Open-Meteo
+# and the local sunrise, sunset and moon calculation.
+place = "Melbourne"
+latitude = -37.8136
+longitude = 144.9631
+timezone = "Australia/Melbourne"

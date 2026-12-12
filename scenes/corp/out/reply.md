@@ -1,0 +1,2 @@
+1. She smiles and holds her badge beside a sweeping orange light ribbon, with glass turnstiles leading toward a recessed elevator bank.
+2. She lifts her badge in a quieter lobby with three cool-lit elevators, rain-streaked city windows, and open dark space on the right.

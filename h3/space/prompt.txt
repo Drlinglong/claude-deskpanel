@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: [Shot 1] Polished 2D anime key-visual illustration animated like a high-quality Live2D scene, preserving the exact girl, her long vivid orange hair, amber eyes, orange flower hair ornament with black ribbon, the sleek white and pale-gold flight suit with gold trim, her white glove resting on the window glass and its faint reflection, the curved ivory and gold starship architecture with thin cyan light channels, the deep-space nebula in teal and violet, the line art, colours and proportions of <Picture 1>. The camera is perfectly static and locked off. Low gravity: her long hair drifts and floats slowly in soft weightless waves, the ribbon tails float gently. She keeps gazing out at the nebula with a quiet wondering expression, breathes softly and performs one slow natural blink. Her gloved hand stays resting on the glass. The nebula glows and shimmers very slowly, a few distant stars twinkle, and the cyan light channels in the hull pulse gently. The whole motion is calm, slow and loop-like. Keep exactly the same hand and arm, a normal neck, no new objects, no extra characters, no text, no logo, no camera movement, no body warping and no background change.
+
+overall_soundscape: A deep soft starship hum and a faint airy ambience. No speech.
+
+non_diegetic_music: N/A

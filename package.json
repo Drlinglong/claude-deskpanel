@@ -1,0 +1,21 @@
+{
+  "name": "turzx-strip",
+  "private": true,
+  "version": "0.1.0",
+  "description": "1920x480 looping backdrop for the TURZX 8.8in sub-display: two MiniMax H3 clips plus a Remotion geometry layer",
+  "scripts": {
+    "studio": "remotion studio",
+    "still": "remotion still Strip out/strip.png --frame=0",
+    "render": "remotion render Strip out/strip.mp4 --codec=h264"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
+}
